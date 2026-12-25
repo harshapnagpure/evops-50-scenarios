@@ -1,2 +1,1 @@
-Git practical scenario practice
-Login feature added
+Application updated by Developer 1
